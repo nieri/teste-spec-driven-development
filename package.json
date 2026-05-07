@@ -1,13 +1,20 @@
 {
-  "name": "teste-spec-driven-development",
+  "name": "insta-dl",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "CLI para baixar e ranquear vídeos de contas públicas do Instagram",
+  "main": "src/index.js",
+  "bin": {
+    "insta-dl": "./src/index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.16.0",
+    "commander": "^14.0.3"
+  }
 }
